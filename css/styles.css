@@ -1,0 +1,21 @@
+h1{
+    color: black;
+}
+
+body{
+    background-color: aquamarine;
+}
+
+.grid{
+    align-items: center;
+    border: #000;
+    padding: auto;
+}
+
+@media (max-width: 768px){
+    body{
+        background-color: #a6fbf1;
+        color:  #000;
+        font-family: "Arial", cursive;
+    }
+}
